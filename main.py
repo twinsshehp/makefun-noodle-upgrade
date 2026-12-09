@@ -9,9 +9,9 @@ the single best upgrade for a packet of instant noodles, to
 import os
 
 LINE = (
-    "Drop in a soft egg, a spoon of chili crisp and a slice of "
-    "American cheese, and the broth turns silky, spicy and rich "
-    "enough to charge rent."
+    "Fold a slice of American cheese into the broth with a jammy egg "
+    "and chili crisp, and a 40-cent packet eats like a twelve-dollar "
+    "bowl."
 )
 
 
